@@ -1,10 +1,10 @@
 <div align="center">
 
-# 🍃 FreshLua
+# ðŸƒ FreshLua
 
 **Clean tools, fast utilities, open-source projects.**
 
-Lua · Python · C# · JSON — building small things that just work.
+Lua Â· Python Â· C# Â· JSON â€” building small things that just work.
 
 [![GitHub](https://img.shields.io/badge/GitHub-FreshLua-7FFF00?style=flat-square&logo=github&logoColor=000000)](https://github.com/FreshLua)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org)
@@ -16,26 +16,26 @@ Lua · Python · C# · JSON — building small things that just work.
 
 ---
 
-## 🧰 What I do
+## ðŸ§° What I do
 
-- **CLI tools** — small command-line utilities that save time
-- **Automation** — scripts that handle repetitive work
-- **Clean code** — readable, minimal, easy to maintain
+- **CLI tools** â€” small command-line utilities that save time
+- **Automation** â€” scripts that handle repetitive work
+- **Clean code** â€” readable, minimal, easy to maintain
 
-## 📦 Featured projects
+## ðŸ“¦ Featured projects
 
-### [jsonfmt](https://github.com/FreshLua/jsonfmt) — Instant JSON Formatter
+### [jsonfmt](https://github.com/FreshLua/jsonfmt) â€” Instant JSON Formatter
 A fast CLI tool to format, minify, validate, and colorize JSON from your terminal.
 
-`Python` · `CLI` · `JSON`
+`Python` Â· `CLI` Â· `JSON`
 
 ### Other work
-- **Thitsle-Framework** — Lua framework
-- **CrimV** — GTA V mod
-- **ApexFramework** — Lua framework
-- **Local-Server-Website**, **Social-Post-App**, **Roblox-DataStore-Leaderstats-Generator**, **FUT-14-PackWeight-Editor**, **Fivem-Standalone-Chat-Commands** — assorted tools and experiments
+- **Thitsle-Framework** â€” Lua framework
+- **CrimV** â€” GTA V mod
+- **ApexFramework** â€” Lua framework
+- **Local-Server-Website**, **Social-Post-App**, **Roblox-DataStore-Leaderstats-Generator**, **FUT-14-PackWeight-Editor**, **Fivem-Standalone-Chat-Commands** â€” assorted tools and experiments
 
-## 🛠️ Tech
+## ðŸ› ï¸ Tech
 
 ![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -44,7 +44,7 @@ A fast CLI tool to format, minify, validate, and colorize JSON from your termina
 ![Windows](https://img.shields.io/badge/Windows-0078D7?style=flat-square&logo=windows&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-## 🎯 Current focus
+## ðŸŽ¯ Current focus
 
 - Build clean, efficient developer tools
 - Ship polished CLI utilities

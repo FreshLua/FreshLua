@@ -36,9 +36,6 @@ A fast CLI tool to format, minify, validate, and colorize JSON from your termina
 
 ### Other work
 - **Thitsle-Framework** - Lua framework
-- **CrimV** - GTA V mod
-- **ApexFramework** - Lua framework
-- **Local-Server-Website**, **Social-Post-App**, **Roblox-DataStore-Leaderstats-Generator**, **FUT-14-PackWeight-Editor**, **Fivem-Standalone-Chat-Commands** - assorted tools and experiments
 
 ## Tech
 

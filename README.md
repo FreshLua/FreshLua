@@ -1,136 +1,59 @@
 <div align="center">
 
-<img width="1983" height="793" alt="image" src="https://github.com/user-attachments/assets/2dcf405c-d57f-4738-9c4d-7324e1d2c5a0" />
+# 🍃 FreshLua
 
-# 🍃 Fresh Lua
-### Clean Code • Fresh Ideas • Better Experiences
+**Clean tools, fast utilities, open-source projects.**
 
-</div>
+Lua · Python · C# · JSON — building small things that just work.
 
----
-
-# 🌿 About Me
-
-```lua
-local FreshLua = {
-    languages = {
-        "Lua",
-        "Python",
-        "JSON",
-        "C#"
-    },
-
-    focus = {
-        "CLI Tools",
-        "Automation",
-        "Utility Scripts",
-        "Clean Code"
-    },
-
-    mindset = "Keep It Fresh",
-    status = "Building useful tools"
-}
-```
-
-# 🔧 Featured Project — JSONFMT CLI
-
-A fast, lightweight CLI tool for formatting JSON directly from your terminal.
-Format, minify, validate, and colorize JSON instantly.
-
-## 👉 https://github.com/FreshLua/jsonfmt
-
-# 📦 Projects Showcase
-
-* ##  JSONFMT — Instant JSON Formatter
-A clean, fast CLI JSON formatter with minify, validate, and colorize support.
-Lua • CLI • JSON Tools
-
----
-
-* ## Fresh Utilities (Coming Soon)
-A collection of small developer‑focused tools written in Lua & Python.
-Automation • Scripting • Developer Tools
-
----
-
-* ## C# Experiments
-Lightweight utilities and prototypes built while learning C#.
-C# • Console Apps • Utility Scripts
-
----
-
-# 🧩 Skills Matrix
-Category	Skills
-Languages	Lua, Python, JSON, C#
-Tools	CLI Development, Automation, Utility Scripts
-Platforms	GitHub, VS Code, Windows, Linux
-Practices	Clean Code, Minimalism, Efficiency
-
----
-
-
-# ⚡ Tech Stack
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=lua,python,cs,github,vscode,git" />
-
----
+[![GitHub](https://img.shields.io/badge/GitHub-FreshLua-7FFF00?style=flat-square&logo=github&logoColor=000000)](https://github.com/FreshLua)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org)
+[![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white)](https://www.lua.org)
+[![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)](https://learn.microsoft.com/dotnet/csharp/)
+[![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)](https://code.visualstudio.com)
 
 </div>
 
-# 📊 GitHub Stats
+---
+
+## 🧰 What I do
+
+- **CLI tools** — small command-line utilities that save time
+- **Automation** — scripts that handle repetitive work
+- **Clean code** — readable, minimal, easy to maintain
+
+## 📦 Featured projects
+
+### [jsonfmt](https://github.com/FreshLua/jsonfmt) — Instant JSON Formatter
+A fast CLI tool to format, minify, validate, and colorize JSON from your terminal.
+
+`Python` · `CLI` · `JSON`
+
+### Other work
+- **Thitsle-Framework** — Lua framework
+- **CrimV** — GTA V mod
+- **ApexFramework** — Lua framework
+- **Local-Server-Website**, **Social-Post-App**, **Roblox-DataStore-Leaderstats-Generator**, **FUT-14-PackWeight-Editor**, **Fivem-Standalone-Chat-Commands** — assorted tools and experiments
+
+## 🛠️ Tech
+
+![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D7?style=flat-square&logo=windows&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+## 🎯 Current focus
+
+- Build clean, efficient developer tools
+- Ship polished CLI utilities
+- Keep learning across Lua, Python, and C#
+
+---
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=FreshLua&show_icons=true&theme=chartreuse-dark&hide_border=true"/>
-
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=FreshLua&theme=chartreuse-dark&hide_border=true"/>
+*"Keep it fresh."*
 
 </div>
-
----
-
-# 🍀 Activity Graph
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=FreshLua&theme=react-dark&bg_color=000000&color=7FFF00&line=7FFF00&point=FFFFFF&hide_border=true" width="100%">
-
----
-
-# 🎯 Current Goals
-
-Build clean, efficient developer tools
-
-Release polished CLI utilities
-
-Improve cross‑language skills (Lua, Python, C#)
-
-Learn something new every day
-
----
-
-# 🏷️ Fresh Lua Badges
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Fresh-Code-7FFF00?style=for-the-badge&logo=lua&logoColor=000000" />
-<img src="https://img.shields.io/badge/Clean-JSON-7FFF00?style=for-the-badge" />
-<img src="https://img.shields.io/badge/CLI-Tools-7FFF00?style=for-the-badge" />
-
-</div>
-
----
-
-# 🌱 Quote
-
-"Keep it fresh."
-
-<div align="center">
-
----
-
-# 💚 Fresh Lua
-
-<img src="https://komarev.com/ghpvc/?username=FreshLua&label=Visitors&color=7FFF00&style=for-the-badge"/>
-
-</div>
-
